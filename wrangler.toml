@@ -1,0 +1,20 @@
+name = "vless-snip-merged"
+main = "worker-merged.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# KV 绑定：变量名必须是 CONFIG_KV（代码里写死的）
+[[kv_namespaces]]
+binding = "CONFIG_KV"
+id = "在这里填你的 KV namespace ID"
+
+# 可选环境变量（都有内置默认值，可不填）
+# [vars]
+# PW = "你的登录密码"
+# AS = "snip-sync-2024"   # 建议改成高熵随机串
+# SB = ""                 # clash 订阅转换后端，可空
+
+# 自定义域名（可选）
+# [[routes]]
+# pattern = "your-domain.com/*"
+# zone_name = "your-domain.com"
