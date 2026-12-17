@@ -10,6 +10,16 @@
 
 ---
 
+> ## ⚠️ 重要提示：合规与风险
+>
+> **本项目属于网络代理类工具。** 据 Cloudflare 自助订阅协议（2025-09 版 2.2.1(j)），禁止使用其服务提供 VPN 或类似代理；违反时可被立即暂停或终止全部服务。
+>
+> 社区实测反馈：部署此类 Worker 后可能出现 **Error 1101**（Worker 抛异常页），且生产环境的 `wrangler tail` 可能看不到对应日志；部分用户收到 Cloudflare Trust & Safety 的滥用通知邮件，且风险是**账号级**的（会影响该账号下其它全部业务）。
+>
+> **请自行评估并承担风险**：本仓库仅供学习与自托管研究，作者不鼓励也不建议在生产账号部署。更稳妥的做法是把代理出口放在自己的服务器上，Cloudflare 侧只承担 DNS / 站点 / Tunnel 等官方支持的用途。
+
+---
+
 ## 相比上游的改进
 
 - **单文件合一**：管理面板、订阅生成、VLESS 代理入口全在一个 Worker，不用再分别部署 Snippet + Manager
@@ -25,6 +35,7 @@
 - 订阅输出：VLESS base64（V2rayN）、sing-box JSON、Clash.Meta（需配转换后端）
 - 代理入口：VLESS over WebSocket，直连 / ProxyIP 回落 / SOCKS5 落地 / fallback 回退，UDP 仅 DNS
 - 鉴权：面板 Cookie 令牌（HMAC-SHA256，7 天），同步接口 API-Key
+- 运维：`GET /version` 返回当前代码版本与运行时标识，部署后可直接访问确认线上跑的是哪一版
 
 ## 部署（详细）
 

@@ -4,6 +4,7 @@
 import { connect } from 'cloudflare:sockets';
 
 const KV_KEY = 'config';
+const BUILD_VERSION = '2026-12-17';
 const SH_BASE = 1000, SH_TTL = 60000, SH_RTTL = 3600000;
 const TK_TTL = 7 * 24 * 3600 * 1000;
 
@@ -879,6 +880,9 @@ export default {
         if (url.pathname === '/api/config') return authed ? await sCfg(request, env) : nAuth();
       }
       if (request.method === 'GET') {
+        if (url.pathname === '/version') {
+          return jsonResp({ version: BUILD_VERSION, runtime: 'cloudflare-workers' });
+        }
         if (url.pathname === '/') {
           return new Response(authed ? gHTML(E) : gLogin(), {
             status: 200,
