@@ -2,20 +2,11 @@
 
 > **二次开发声明**：本项目是对 [ryty1/cf_Snippets](https://github.com/ryty1/cf_Snippets) 的**二次开发**。原项目 segplica 由 [老王 eooce](https://github.com/eooce/Cloudflare-proxy)、[CM 大佬 cmliu](https://github.com/cmliu/CF-Workers-BPSUB) 编写，后经 [饭奇骏 frankiejun](https://github.com/frankiejun) 优化，由 ryty1 整理发布。本项目在其基础上将「配置管理面板」与「VLESS WebSocket 代理片段」合并为**单一 Cloudflare Worker**，并去掉了代理侧对外部管理端的 HTTP 回调依赖。版权归原作者所有，本仓库仅作个人学习与二次开发用途。
 
-![二次开发](https://img.shields.io/badge/二次开发-fork-blueviolet?style=flat-square)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f6821f?style=flat-square&logo=cloudflare&logoColor=white)
-![VLESS](https://img.shields.io/badge/协议-VLESS-green?style=flat-square)
-![WebSocket](https://img.shields.io/badge/传输-WebSocket-blue?style=flat-square)
-![Cloudflare KV](https://img.shields.io/badge/存储-KV-orange?style=flat-square)
-![socks5 落地](https://img.shields.io/badge/落地-socks5-yellow?style=flat-square)
-![sing-box](https://img.shields.io/badge/订阅-sing%2Bbox-blueviolet?style=flat-square)
-![Clash.Meta](https://img.shields.io/badge/订阅-Clash.Meta-red?style=flat-square)
-![V2rayN](https://img.shields.io/badge/订阅-V2rayN-teal?style=flat-square)
-![JavaScript](https://img.shields.io/badge/语言-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![语法检查](https://img.shields.io/badge/语法检查-node%20--check-pass-green?style=flat-square)
-![运行时冒烟测试](https://img.shields.io/badge/运行时测试-6%2F6%20pass-brightgreen?style=flat-square)
-![代理KV直读验证](https://img.shields.io/badge/代理KV直读-0%20外部回调-brightgreen?style=flat-square)
-![许可证](https://img.shields.io/badge/许可证-原作者所有-lightgrey?style=flat-square)
+![stars](https://img.shields.io/github/stars/qianhu111/cf-snippets-merged-worker?style=flat-square)
+![forks](https://img.shields.io/github/forks/qianhu111/cf-snippets-merged-worker?style=flat-square)
+![license](https://img.shields.io/badge/license-original%20authors-lightgrey?style=flat-square)
+![language](https://img.shields.io/badge/language-JavaScript-f7df1e?style=flat-square)
+![fork](https://img.shields.io/badge/fork-二次开发-blueviolet?style=flat-square)
 
 ---
 
